@@ -1,0 +1,11 @@
+list = ["banana",True,4,55,"55","666",55]
+list.append("apple")
+print(list)
+list.reverse()
+print(list)
+list.insert(9,"yasin")
+print(list)
+list.remove("yasin")
+print(list)
+list.pop(0)
+print(list)
